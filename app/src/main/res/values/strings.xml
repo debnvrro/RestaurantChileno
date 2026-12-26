@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Restaurant Chileno</string>
+    <string name="plato_pastel_choclo">Pastel de Choclo</string>
+    <string name="plato_cazuela">Cazuela</string>
+    <string name="etiqueta_cantidad">Cant.</string>
+    <string name="etiqueta_comida">Comida</string>
+    <string name="etiqueta_propina">Propina</string>
+    <string name="etiqueta_total">TOTAL</string>
+    <string name="desc_logo">Logo del restaurante</string>
+    <string name="desc_pastel">Imagen de Pastel de Choclo</string>
+    <string name="desc_cazuela">Imagen de Cazuela</string>
+</resources>
